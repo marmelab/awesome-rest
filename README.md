@@ -88,6 +88,7 @@ A collaborative list of great resources about RESTful API architecture, developm
 
  * [restler](https://github.com/danwrong/restler) - REST client library for node.js.
  * [unirest for Node.js](https://github.com/Mashape/unirest-nodejs) - Simplified, lightweight HTTP client library.
+ * [hyperliquid-perps-funding-mcp](https://github.com/theluckystrike/hyperliquid-perps-funding-mcp) - Node.js MCP client wrapper for Hyperliquid perpetual futures REST endpoints including mid prices, funding rates, open interest, and L2 orderbooks.
 
 ### Ruby Clients
 
