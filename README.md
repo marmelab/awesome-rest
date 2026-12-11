@@ -232,6 +232,7 @@ A collaborative list of great resources about RESTful API architecture, developm
 * [Postman](https://www.postman.com/) - Cross-platform API development and testing platform.
 * [SoapUI](https://www.soapui.org/) - Cross-platform API testing tool for REST and SOAP APIs.
 * [RapidAPI](https://paw.cloud/) - Full-featured HTTP client for macOS.
+* [Voiden](https://github.com/VoidenHQ/voiden) - Offline, open-source API client that keeps requests as plain-text files in Git.
 
 ### Mocking
 
