@@ -233,6 +233,7 @@ A collaborative list of great resources about RESTful API architecture, developm
 * [SoapUI](https://www.soapui.org/) - Cross-platform API testing tool for REST and SOAP APIs.
 * [RapidAPI](https://paw.cloud/) - Full-featured HTTP client for macOS.
 * [Voiden](https://github.com/VoidenHQ/voiden) - Offline, open-source API client that keeps requests as plain-text files in Git.
+* [Specly](https://mac.knowns.dev/specly) - Native macOS API client with live OpenAPI 3.1 response validation, spec drift tracking, GraphQL, SSE and WebSocket streaming, and plain YAML collections in Git.
 
 ### Mocking
 
