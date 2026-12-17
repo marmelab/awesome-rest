@@ -257,6 +257,8 @@ A collaborative list of great resources about RESTful API architecture, developm
 
 * [JSON Schema](http://json-schema.org/) - Declarative language that allows you to annotate and validate JSON documents
 
+* [waba-raw-hmac](https://github.com/kinverylong-ai/waba-raw-hmac) - Zero-dependency Node/Express/Fastify raw-body HMAC-SHA256 webhook signature validator.
+
 ### Public REST APIs To Use In Tests
 
 * [Public APIs](https://publicapis.dev/) - The world's largest directory of public APIs.
