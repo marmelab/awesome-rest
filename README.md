@@ -246,6 +246,7 @@ A collaborative list of great resources about RESTful API architecture, developm
 * [Mockoon](https://mockoon.com) - Easily create mock APIs locally. No remote deployment, no account required, open source.
 * [Mockintosh](https://mockintosh.io/) - A mock server generator that's capable to generate RESTful APIs and communicate with the message queues to mimick asynchronous tasks.
 * [Mockae](https://mockae.com/) - Fake REST API powered by Lua.
+* [Hookdeck Inspect](https://inspect.hookdeck.com) - Free, no-signup webhook tester with temporary HTTPS URLs, payload inspection, and example payloads from 500+ platforms.
 
 ### Debugging Proxies
 
