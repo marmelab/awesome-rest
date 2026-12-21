@@ -263,6 +263,7 @@ A collaborative list of great resources about RESTful API architecture, developm
 * [Public APIs](https://publicapis.dev/) - The world's largest directory of public APIs.
 * [APIs.guru](https://APIs.guru) - Wikipedia for Web APIs, each API has OpenAPI/Swagger description.
 * [JSON Placeholder](https://jsonplaceholder.typicode.com/) - Fake REST API abput posts, users and comments
+* [RestAtlas](https://restatlas.windseed.app/) - Curated directory of public REST APIs with verified auth models, rate limits, free-tier quotas, and interactive pricing calculators.
 
 ## Documentation
 
