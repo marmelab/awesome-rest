@@ -264,6 +264,8 @@ A collaborative list of great resources about RESTful API architecture, developm
 * [Public APIs](https://publicapis.dev/) - The world's largest directory of public APIs.
 * [APIs.guru](https://APIs.guru) - Wikipedia for Web APIs, each API has OpenAPI/Swagger description.
 * [JSON Placeholder](https://jsonplaceholder.typicode.com/) - Fake REST API abput posts, users and comments
+* [NoctHost Public GPU & Cloud API](https://nocthost.com/api/public/v1/gpus) - Unauthenticated live JSON endpoints for hourly NVIDIA GPU pricing and regional cloud availability (`/api/public/v1/gpus`, `/api/public/v1/deployable`).
+
 
 ## Documentation
 
