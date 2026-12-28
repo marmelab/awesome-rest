@@ -234,6 +234,8 @@ A collaborative list of great resources about RESTful API architecture, developm
 * [RapidAPI](https://paw.cloud/) - Full-featured HTTP client for macOS.
 * [Voiden](https://github.com/VoidenHQ/voiden) - Offline, open-source API client that keeps requests as plain-text files in Git.
 * [Bruno](https://github.com/usebruno/bruno) - Open-source IDE for exploring and testing APIs, storing collections as plain-text files in Git.
+* [Local API & MCP Inspector](https://github.com/NeuramanceHQ/vscode-local-api-mcp) - Zero-dependency, zero-login local `.http`/`.rest` REST & Streamable HTTP MCP client extension for VS Code and Cursor with Thunder Client / Postman v2.1 import.
+* [OpenAPI & MCP Security Guard](https://github.com/NeuramanceHQ/vscode-openapi-mcp-guard) - Zero-dependency local OpenAPI 3.x / Swagger 2.0 & MCP security auditor and live endpoint tester with SARIF 2.1.0 export.
 
 ### Mocking
 
