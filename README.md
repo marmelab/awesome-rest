@@ -234,6 +234,7 @@ A collaborative list of great resources about RESTful API architecture, developm
 * [RapidAPI](https://paw.cloud/) - Full-featured HTTP client for macOS.
 * [Voiden](https://github.com/VoidenHQ/voiden) - Offline, open-source API client that keeps requests as plain-text files in Git.
 * [Bruno](https://github.com/usebruno/bruno) - Open-source IDE for exploring and testing APIs, storing collections as plain-text files in Git.
+* [Postman GPUI](https://github.com/847850277/postman-gpui) - Native Rust and GPUI HTTP client with a single-binary CLI and MCP server for Git-native HTTP and SQL (SQLite, MySQL, PostgreSQL) end-to-end testing.
 
 ### Mocking
 
