@@ -258,6 +258,7 @@ A collaborative list of great resources about RESTful API architecture, developm
 ### Validating
 
 * [JSON Schema](http://json-schema.org/) - Declarative language that allows you to annotate and validate JSON documents
+* [OpenAPI Diff & Contract Studio](https://github.com/Liebreich-Software/openapi-contract-studio) - Offline, zero-egress OpenAPI 2.0/3.0/3.1 contract validator, Git-ref breaking-change diff, and OWASP API Top 10 static gate for VS Code, Open VSX, and JetBrains (free core, optional Pro tier).
 
 ### Public REST APIs To Use In Tests
 
