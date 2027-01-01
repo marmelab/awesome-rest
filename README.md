@@ -234,6 +234,7 @@ A collaborative list of great resources about RESTful API architecture, developm
 * [RapidAPI](https://paw.cloud/) - Full-featured HTTP client for macOS.
 * [Voiden](https://github.com/VoidenHQ/voiden) - Offline, open-source API client that keeps requests as plain-text files in Git.
 * [Bruno](https://github.com/usebruno/bruno) - Open-source IDE for exploring and testing APIs, storing collections as plain-text files in Git.
+* [LocalREST](https://liebreichsoftware.com/apps/localrest/) - VS Code REST client that runs requests from project files and imports Postman, Thunder Client, .http, and OpenAPI.
 
 ### Mocking
 
